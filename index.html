@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>O Meu Site</title>
+  <meta name="description" content="Um website simples criado gratuitamente com GitHub Pages." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">O Meu Site</h1>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contactos">Contactos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero">
+      <h2>Olá — eu sou [o teu nome]</h2>
+      <p>Este é um site simples, rápido e responsivo, publicado gratuitamente.</p>
+      <a class="btn" href="#projetos">Ver projetos</a>
+    </section>
+
+    <section id="sobre" class="card">
+      <h3>Sobre mim</h3>
+      <p>Breve descrição — o que fazes, skills, interesses.</p>
+    </section>
+
+    <section id="projetos" class="card">
+      <h3>Projetos</h3>
+      <ul>
+        <li>Projeto A — descrição curta</li>
+        <li>Projeto B — descrição curta</li>
+      </ul>
+    </section>
+
+    <section id="contactos" class="card">
+      <h3>Contactos</h3>
+      <p>Email: teuemail@example.com</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> O Meu Site</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
